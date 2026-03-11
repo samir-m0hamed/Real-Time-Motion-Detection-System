@@ -3,7 +3,7 @@
 Lightweight computer vision–based security system designed to detect unauthorized motion in real-time video streams.  
 The system leverages **classical OpenCV techniques** to analyze temporal frame differences, detect movement, highlight intruders with bounding boxes, and automatically capture evidence frames whenever suspicious activity occurs.
 
-This project demonstrates an efficient **motion detection pipeline** suitable for lightweight surveillance systems without requiring deep learning models.
+This project demonstrates an efficient **motion detection pipeline** suitable for surveillance systems without requiring deep learning models.
 
 ---
 
