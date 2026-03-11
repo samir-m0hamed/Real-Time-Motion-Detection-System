@@ -10,24 +10,24 @@ This project demonstrates an efficient **motion detection pipeline** suitable fo
 # 🚀 Features
 
 - ### Motion Detection
-Detects motion by computing the **absolute difference between consecutive frames**, allowing the system to isolate dynamic regions in the video stream.
+      Detects motion by computing the **absolute difference between consecutive frames**, allowing the system to isolate dynamic regions in the video stream.
 
 - ### Noise Reduction
-Reduces false positives by applying:
+      Reduces false positives by applying:
 
   - **Binary Thresholding (`cv2.threshold`)**
   - **Contour Area Filtering**
 
-Only contours with an area greater than **250 pixels** are considered valid motion events.
+      Only contours with an area greater than **250 pixels** are considered valid motion events.
 
 - ### Real-Time Alerts
-Displays a **"Burglar Alert" notification** directly on the video feed whenever significant motion is detected.
+      Displays a **"Burglar Alert" notification** directly on the video feed whenever significant motion is detected.
 
 - ### Intruder Visualization
-Highlights moving objects using **green bounding boxes**, enabling clear visualization and tracking.
+      Highlights moving objects using **green bounding boxes**, enabling clear visualization and tracking.
 
 - ### Evidence Capture
-Automatically **saves frames as `.jpg` images** whenever motion is detected to preserve visual evidence.
+      Automatically **saves frames as `.jpg` images** whenever motion is detected to preserve visual evidence.
 
 ---
 
