@@ -1,18 +1,18 @@
-# 🛡️ Real-Time Motion Detection System
+# 🚨 Real-Time Motion Detection System
 
-**Burglar-Guard** is a lightweight computer vision–based security system designed to detect unauthorized motion in real-time video streams.  
+Lightweight computer vision–based security system designed to detect unauthorized motion in real-time video streams.  
 The system leverages **classical OpenCV techniques** to analyze temporal frame differences, detect movement, highlight intruders with bounding boxes, and automatically capture evidence frames whenever suspicious activity occurs.
 
-This project demonstrates an efficient **motion detection pipeline** suitable for lightweight surveillance systems without requiring deep learning models.
+This project demonstrates an efficient **motion detection pipeline** suitable for lightweight surveillance systems without any deep learning models.
 
 ---
 
 # 🚀 Features
 
-### 🔍 Motion Detection
+### Motion Detection
 Detects motion by computing the **absolute difference between consecutive frames**, allowing the system to isolate dynamic regions in the video stream.
 
-### 🧹 Noise Reduction
+### Noise Reduction
 Reduces false positives by applying:
 
 - **Binary Thresholding (`cv2.threshold`)**
@@ -20,13 +20,13 @@ Reduces false positives by applying:
 
 Only contours with an area greater than **250 pixels** are considered valid motion events.
 
-### 🚨 Real-Time Alerts
+### Real-Time Alerts
 Displays a **"Burglar Alert" notification** directly on the video feed whenever significant motion is detected.
 
-### 🟩 Intruder Visualization
+### Intruder Visualization
 Highlights moving objects using **green bounding boxes**, enabling clear visualization and tracking.
 
-### 📸 Evidence Capture
+### Evidence Capture
 Automatically **saves frames as `.jpg` images** whenever motion is detected to preserve visual evidence.
 
 ---
